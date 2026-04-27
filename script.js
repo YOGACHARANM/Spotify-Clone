@@ -46,7 +46,7 @@ function changeAudioSource(src) {
 
 // Example usage:
 // previousButton.addEventListener('click', function () {
-//     // Change the source to the previous track
+//     // Change the source to the previous track "think for it"
 //     changeAudioSource('path-to-previous-track.mp3');
 // });
 
