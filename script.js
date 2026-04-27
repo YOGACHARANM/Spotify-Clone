@@ -6,6 +6,7 @@ const audioElement = document.querySelector('audio');
 playButton.addEventListener('click', function () {
     if (audioElement.paused) {
         audioElement.play();
+        
         playButton.classList.add('fa-pause');
         playButton.classList.remove('fa-circle-play');
     } else {
